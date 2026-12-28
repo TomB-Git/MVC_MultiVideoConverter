@@ -1,0 +1,4 @@
+E:\VSProjects\Builds\MVC\Linux64\MVC.pdb
+E:\VSProjects\Builds\MVC\Linux64\libHarfBuzzSharp.so
+E:\VSProjects\Builds\MVC\Linux64\libSkiaSharp.so
+E:\VSProjects\Builds\MVC\Linux64\MVC

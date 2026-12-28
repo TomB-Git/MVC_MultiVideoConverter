@@ -3,6 +3,7 @@ using System;
 using System.IO;
 using Xabe.FFmpeg;
 using Xabe.FFmpeg.Downloader;
+using Velopack;
 
 namespace MVC
 {
@@ -12,9 +13,11 @@ namespace MVC
         [STAThread]
         public static void Main(string[] args)
         {
+            VelopackApp.Build().Run();
             try
             {
-                var ffFolder = Path.Combine(AppContext.BaseDirectory, "ffmpeg");
+                var appDataFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MultiVideoConverter");
+                var ffFolder = Path.Combine(appDataFolder, "ffmpeg");
                 var ffExe = Path.Combine(ffFolder, "ffmpeg.exe");
                 if (!File.Exists(ffExe))
                 {
