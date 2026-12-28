@@ -1,0 +1,7 @@
+E:\VSProjects\Builds\MVC\Winx64\MVC.pdb
+E:\VSProjects\Builds\MVC\Winx64\av_libglesv2.dll
+E:\VSProjects\Builds\MVC\Winx64\libHarfBuzzSharp.dll
+E:\VSProjects\Builds\MVC\Winx64\libHarfBuzzSharp.pdb
+E:\VSProjects\Builds\MVC\Winx64\libSkiaSharp.dll
+E:\VSProjects\Builds\MVC\Winx64\libSkiaSharp.pdb
+E:\VSProjects\Builds\MVC\Winx64\MVC.exe

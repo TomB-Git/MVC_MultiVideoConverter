@@ -476,7 +476,6 @@ E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\createdump.exe
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\hostfxr.dll
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\hostpolicy.dll
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\mscordaccore.dll
-E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\mscordaccore_amd64_amd64_10.0.826.23019.dll
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\mscordbi.dll
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\mscorrc.dll
 E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\msquic.dll
@@ -494,3 +493,5 @@ E:\VSProjects\MVC_2\MVC\obj\Release\net10.0\win-x64\refint\MVC.dll
 E:\VSProjects\MVC_2\MVC\obj\Release\net10.0\win-x64\MVC.pdb
 E:\VSProjects\MVC_2\MVC\obj\Release\net10.0\win-x64\MVC.genruntimeconfig.cache
 E:\VSProjects\MVC_2\MVC\obj\Release\net10.0\win-x64\ref\MVC.dll
+E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\Velopack.dll
+E:\VSProjects\MVC_2\MVC\bin\Release\net10.0\win-x64\mscordaccore_amd64_amd64_10.0.1226.42308.dll
